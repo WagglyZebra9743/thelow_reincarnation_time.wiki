@@ -13,10 +13,12 @@ Welcome to the thelow_reincarnation_time wiki!
 このタイムのデータはconfigに保管されているので異常な挙動をした場合はデータを削除してみてください
 
 /timer rank_send で最速タイムを送信します
+ただしこのコマンドは地上ワールドでのみ実行可能です
 
 /timer rank_get <sword|bow|magic|all> <個数>
 個数分のその種類のランキングを取得します
 /timer rank_get sword 20と入力すると、剣転生の20位までのランキングがチャットに表示されます
+数字を省略した場合は10位まで取得します
 エラーが出た場合は時間を空けて再度実行してみてください
 
 /timer help でヘルプを見れます
