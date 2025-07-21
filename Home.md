@@ -23,3 +23,5 @@ Welcome to the thelow_reincarnation_time wiki!
 
 /timer help でヘルプを見れます
 
+
+そして実は/timerは省略形で正式には/reincarnation_timerという.....長いね
